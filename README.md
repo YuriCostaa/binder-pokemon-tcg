@@ -1,4 +1,8 @@
-# Binder Master Set: Zeraora & Meowth
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img alt="Binder Master Set: Zeraora & Meowth" src="./assets/banner-dark.svg" width="100%">
+</picture>
 
 Binder digital para acompanhar uma coleção de cartas do Pokémon Estampas Ilustradas (TCG) em português. Ele reúne todas as versões do Zeraora e do Meowth lançadas no Brasil, com cada bolso do binder representando uma versão da carta (normal, foil, reverse foil e paralelas).
 
